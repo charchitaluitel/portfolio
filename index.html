@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Charchita Luitel — Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-initials">CL</span>
+        <span class="logo-name">Charchita Luitel</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Work</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-nav">Let's Talk</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#portfolio" class="mobile-link">Work</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-primary mobile-cta">Let's Talk</a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section id="hero">
+    <!-- Decorative background petals -->
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+
+    <div class="hero-inner">
+      <!-- Left: Text content -->
+      <div class="hero-text">
+        <p class="hero-eyebrow reveal-up">Creative Professional · Kathmandu, Nepal</p>
+
+        <h1 class="hero-name reveal-up delay-1">
+          Charchita<br>
+          <em>Luitel</em>
+        </h1>
+
+        <div class="hero-roles reveal-up delay-2">
+          <span class="role-tag" id="rotatingRole">Graphic Designer</span>
+        </div>
+
+        <p class="hero-intro reveal-up delay-3">
+          I craft beautiful visuals, engaging videos, and modern websites that leave
+          a lasting impression. Every pixel is intentional, every frame deliberate.
+        </p>
+
+        <div class="hero-ctas reveal-up delay-4">
+          <a href="#portfolio" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-stats reveal-up delay-5">
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">60+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Creative Disciplines</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Photo placeholder -->
+      <div class="hero-photo reveal-right delay-2">
+        <div class="photo-frame">
+          <img src="church.jpeg" alt="Charchita Luitel" class="profile-photo">
+          <!-- Floating decorative elements -->
+          <div class="float-badge badge-1">
+            <span>✦</span> Design
+          </div>
+          <div class="float-badge badge-2">
+            <span>◈</span> Code
+          </div>
+          <div class="float-badge badge-3">
+            <span>▶</span> Video
+          </div>
+        </div>
+        <div class="photo-ring ring-outer"></div>
+        <div class="photo-ring ring-inner"></div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT
+  ═══════════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-inner">
+
+        <div class="about-visual reveal-left">
+          <div class="about-card-grid">
+            <div class="about-accent-card card-rose">
+              <span class="accent-icon icon-3d icon-palette"></span>
+              <p>Visual Storyteller</p>
+            </div>
+            <div class="about-accent-card card-blush">
+              <span class="accent-icon icon-3d icon-spark"></span>
+              <p>Detail-Obsessed</p>
+            </div>
+            <div class="about-accent-card card-sage">
+              <span class="accent-icon icon-3d icon-leaf"></span>
+              <p>Idea-Driven</p>
+            </div>
+            <div class="about-accent-card card-sky">
+              <span class="accent-icon icon-3d icon-screen"></span>
+              <p>Code-Fluent</p>
+            </div>
+          </div>
+          <div class="about-quote-block">
+            <blockquote>
+              "Design is not just what it looks like — it's how it makes people feel."
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <div class="section-label">About Me</div>
+          <h2 class="section-heading">A Creative Mind<br>Behind Every Pixel</h2>
+
+          <p class="about-lead">
+            Hi, I'm Charchita — a multi-disciplinary creative professional based in Kathmandu, Nepal.
+            I blend design intuition with technical skill to build experiences that feel both
+            beautiful and purposeful.
+          </p>
+          <p class="about-body">
+            With expertise spanning graphic design, video editing, web design, and front-end
+            development, I offer a rare combination of visual artistry and coding fluency.
+            Whether I'm crafting a brand identity, cutting a cinematic reel, or building a
+            responsive website from scratch — I bring the same dedication to quality in every medium.
+          </p>
+          <p class="about-body">
+            I believe great creative work is born from curiosity, iteration, and a genuine passion
+            for the craft. I'm always learning, always growing, and always chasing that perfect
+            balance between aesthetics and function.
+          </p>
+
+          <div class="about-values">
+            <div class="value-pill">✦ Aesthetic Precision</div>
+            <div class="value-pill">✦ Clean Code</div>
+            <div class="value-pill">✦ Timely Delivery</div>
+            <div class="value-pill">✦ Client-Focused</div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Work With Me</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       SERVICES
+  ═══════════════════════════════════════════ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">What I Do</div>
+        <h2 class="section-heading">Services I Offer</h2>
+        <p class="section-sub">From concept to completion — every creative need, covered.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal-up delay-1" data-color="rose">
+          <div class="service-icon-wrap icon-cube icon-design-3d" aria-hidden="true"></div>
+          <h3>Graphic Design</h3>
+          <p>Brand identities, logos, social media graphics, posters, flyers, and print materials that communicate your message with clarity and visual impact.</p>
+          <ul class="service-list">
+            <li>Logo & Brand Identity</li>
+            <li>Social Media Design</li>
+            <li>Print & Digital Materials</li>
+            <li>UI / UX Mockups</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+        <div class="service-card reveal-up delay-2" data-color="blush">
+          <div class="service-icon-wrap icon-cube icon-video-3d" aria-hidden="true"></div>
+          <h3>Video Editing</h3>
+          <p>Polished video content — from promotional reels and YouTube videos to cinematic edits — crafted to engage, inspire, and retain viewers.</p>
+          <ul class="service-list">
+            <li>Promotional & Brand Videos</li>
+            <li>YouTube & Social Reels</li>
+            <li>Motion Graphics & Titles</li>
+            <li>Color Grading & Audio Sync</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+        <div class="service-card reveal-up delay-3" data-color="sage">
+          <div class="service-icon-wrap icon-cube icon-web-3d" aria-hidden="true"></div>
+          <h3>Web Design</h3>
+          <p>Visually stunning, user-centric website designs planned with strong layout thinking and built for conversions, clarity, and lasting impressions.</p>
+          <ul class="service-list">
+            <li>Landing Page Design</li>
+            <li>Portfolio & Business Sites</li>
+            <li>Wireframing & Prototyping</li>
+            <li>WordPress Themes</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+        <div class="service-card reveal-up delay-4" data-color="sky">
+          <div class="service-icon-wrap icon-cube icon-code-3d" aria-hidden="true"></div>
+          <h3>Front-End Development</h3>
+          <p>Clean, semantic, responsive code that turns beautiful designs into fast, functional websites using HTML, CSS, and JavaScript.</p>
+          <ul class="service-list">
+            <li>HTML / CSS / JavaScript</li>
+            <li>Responsive & Mobile-First</li>
+            <li>Animations & Interactions</li>
+            <li>WordPress Development</li>
+          </ul>
+          <div class="service-hover-line"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       PORTFOLIO
+  ═══════════════════════════════════════════ -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">My Work</div>
+        <h2 class="section-heading">Selected Projects</h2>
+        <p class="section-sub">A curated look at recent work across all four disciplines.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="portfolio-filters reveal-up delay-1">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+        <button class="filter-btn" data-filter="video">Video Editing</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="code">Front-End Dev</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-category="graphic">
+          <div class="project-img" style="background: linear-gradient(135deg, #f8d7e3 0%, #e8c4d0 100%);">
+            <div class="project-img-inner">
+              <span class="project-emoji">🌸</span>
+            </div>
+            <div class="project-overlay">
+              <button class="project-view-btn project-detail-btn"
+                data-title="Bloom Beauty — Brand Identity"
+                data-type="Graphic Design"
+                data-tools="Brand visuals, color palette, social media design"
+                data-goal="Create a soft, memorable brand identity for a beauty startup."
+                data-result="Designed a consistent visual system with brand colors, social templates, and marketing-ready layouts.">View Details</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Graphic Design</span>
+            <h3>Bloom Beauty — Brand Identity</h3>
+            <p>Complete brand identity including logo, color palette, typography, and marketing collateral for a beauty startup.</p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="video">
+          <div class="project-img" style="background: linear-gradient(135deg, #dce8f5 0%, #c2d6ec 100%);">
+            <div class="project-img-inner">
+              <span class="project-emoji">🎬</span>
+            </div>
+            <div class="project-overlay">
+              <button class="project-view-btn project-detail-btn"
+                data-title="Wanderlust Travel Reel"
+                data-type="Video Editing"
+                data-tools="Short-form editing, color grading, music sync"
+                data-goal="Turn raw travel clips into an emotional and cinematic story."
+                data-result="Edited a polished reel with smooth pacing, custom titles, ambient sound, and visual transitions.">View Details</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Video Editing</span>
+            <h3>Wanderlust Travel Reel</h3>
+            <p>A cinematic 3-minute travel documentary reel with color grading, custom motion titles, and ambient soundtrack.</p>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="web">
+          <div class="project-img" style="background: linear-gradient(135deg, #d8eedc 0%, #bfddcc 100%);">
+            <div class="project-img-inner">
+              <span class="project-emoji">💻</span>
+            </div>
+            <div class="project-overlay">
+              <button class="project-view-btn project-detail-btn"
+                data-title="Artisan Coffee — Landing Page"
+                data-type="Web Design"
+                data-tools="Landing page layout, responsive structure, visual hierarchy"
+                data-goal="Design a warm and premium website experience for a boutique café."
+                data-result="Created a conversion-focused landing page concept with strong sections, clear CTA flow, and elegant visuals.">View Details</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Web Design</span>
+            <h3>Artisan Coffee — Landing Page</h3>
+            <p>A premium landing page design for a boutique café brand, emphasizing warmth, elegance, and appetite appeal.</p>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card" data-category="code">
+          <div class="project-img" style="background: linear-gradient(135deg, #e8dff7 0%, #d4c7ee 100%);">
+            <div class="project-img-inner">
+              <span class="project-emoji">⚡</span>
+            </div>
+            <div class="project-overlay">
+              <button class="project-view-btn project-detail-btn"
+                data-title="Pulse — Interactive Dashboard"
+                data-type="Front-End Development"
+                data-tools="HTML, CSS, JavaScript, interactive UI"
+                data-goal="Build a clean dashboard interface that feels modern and easy to use."
+                data-result="Created a responsive interface with smooth interactions, card layouts, and animated data presentation.">View Details</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Front-End Dev</span>
+            <h3>Pulse — Interactive Dashboard</h3>
+            <p>A fully responsive analytics dashboard built with vanilla HTML, CSS, and JavaScript with smooth data animations.</p>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card" data-category="graphic">
+          <div class="project-img" style="background: linear-gradient(135deg, #fde8d0 0%, #f5d5b5 100%);">
+            <div class="project-img-inner">
+              <span class="project-emoji">✨</span>
+            </div>
+            <div class="project-overlay">
+              <button class="project-view-btn project-detail-btn"
+                data-title="Social Media Kit — NepStar Café"
+                data-type="Graphic Design"
+                data-tools="Social media creatives, template system, campaign design"
+                data-goal="Create a reusable social media visual kit for a local food brand."
+                data-result="Designed a consistent set of platform-ready post templates with strong food-brand appeal.">View Details</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Graphic Design</span>
+            <h3>Social Media Kit — NepStar Café</h3>
+            <p>30-piece social media template kit with consistent visual language, Canva-editable, for a local food brand.</p>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card" data-category="code">
+          <div class="project-img" style="background: linear-gradient(135deg, #f5e8f0 0%, #e8d0e3 100%);">
+            <div class="project-img-inner">
+              <span class="project-emoji">🌐</span>
+            </div>
+            <div class="project-overlay">
+              <button class="project-view-btn project-detail-btn"
+                data-title="EcoLeaf — WordPress Site"
+                data-type="Web / WordPress"
+                data-tools="Website layout, WordPress structure, responsive pages"
+                data-goal="Create a calm, clean website style for an eco-lifestyle blog."
+                data-result="Designed a clean website structure with scroll-friendly sections and blog-focused visual presentation.">View Details</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Front-End Dev</span>
+            <h3>EcoLeaf — WordPress Site</h3>
+            <p>Custom WordPress theme for an eco-lifestyle blog, featuring a clean design, scroll animations, and custom post templates.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="portfolio-cta reveal-up">
+        <p>Interested in working together?</p>
+        <a href="#contact" class="btn btn-primary">Start a Project</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       SKILLS
+  ═══════════════════════════════════════════ -->
+    <section id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <div class="section-label">Creative Ability</div>
+        <h2 class="section-heading">Skills & Tools</h2>
+        <p class="section-sub">
+          A focused mix of creative production, web design, front-end development, audio editing, and AI voice tools.
+        </p>
+      </div>
+
+      <div class="skills-layout">
+
+        <!-- Skill bars column -->
+        <div class="skill-bars reveal-left">
+          <h3 class="skills-subtitle">Proficiency</h3>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span>Graphic Design & Visual Layouts</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="92"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span>Short-Form Video Editing</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="88"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span>Website Layout Design</span>
+              <span class="skill-pct">86%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="86"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span>HTML, CSS & JavaScript</span>
+              <span class="skill-pct">84%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="84"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span>Voiceover & Audio Editing</span>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="82"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-meta">
+              <span>AI Voice & Content Support</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tool chips column -->
+        <div class="skill-chips reveal-right">
+          <h3 class="skills-subtitle">Tools & Creative Areas</h3>
+
+          <div class="chips-grid updated-chips-grid">
+            <div class="chip chip-design">
+              <span class="chip-icon chip-3d">🎨</span>
+              <span>Graphic Design</span>
+            </div>
+
+            <div class="chip chip-video">
+              <span class="chip-icon chip-3d">🎬</span>
+              <span>Video Editing</span>
+            </div>
+
+            <div class="chip chip-code">
+              <span class="chip-icon chip-3d">🖥️</span>
+              <span>Web Design</span>
+            </div>
+
+            <div class="chip chip-code">
+              <span class="chip-icon chip-3d">⚙️</span>
+              <span>HTML CSS JS</span>
+            </div>
+
+            <div class="chip chip-audio">
+              <span class="chip-icon chip-3d">🎙️</span>
+              <span>ElevenLabs</span>
+            </div>
+
+            <div class="chip chip-audio">
+              <span class="chip-icon chip-3d">🔊</span>
+              <span>Play.ht</span>
+            </div>
+
+            <div class="chip chip-audio">
+              <span class="chip-icon chip-3d">🎧</span>
+              <span>Audacity</span>
+            </div>
+
+            <div class="chip chip-video">
+              <span class="chip-icon chip-3d">📱</span>
+              <span>Social Media Creatives</span>
+            </div>
+
+            <div class="chip chip-design">
+              <span class="chip-icon chip-3d">✨</span>
+              <span>Content Creation Support</span>
+            </div>
+
+            <div class="chip chip-code">
+              <span class="chip-icon chip-3d">📐</span>
+              <span>Responsive Layouts</span>
+            </div>
+          </div>
+
+          <div class="soft-skills-block">
+            <h4>Working Style</h4>
+            <div class="soft-skill-pills">
+              <span>Creative Thinking</span>
+              <span>Attention to Detail</span>
+              <span>Time Management</span>
+              <span>Clear Communication</span>
+              <span>Consistent Delivery</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT
+  ═══════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+
+        <!-- Left: Contact info -->
+        <div class="contact-info reveal-left">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-heading">Let's Create<br>Something <em>Beautiful</em></h2>
+          <p class="contact-intro">
+            Have a project in mind, a brand to build, a video to produce, or a website to launch?
+            I'd love to hear about it. Let's talk!
+          </p>
+
+          <div class="contact-details">
+            <a href="mailto:charchita@example.com" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2" y="4" width="20" height="16" rx="3"/>
+                  <path d="M2 7l10 7 10-7"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">charchita@example.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+977-9800000000" class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.02 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+977-9800000000</span>
+              </div>
+            </a>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="2" width="20" height="20" rx="3"/>
+                <path d="M7 10v8M7 7v.5M12 18v-4a2 2 0 014 0v4M12 10v8"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Behance">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 12h8a3 3 0 000-6H3v12h9a3 3 0 000-6H3"/>
+                <path d="M15 8h6M15.5 12c0-2.5 2-4 4.5-4s4.5 1.5 4.5 4H15.5z" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3c-3 4-4 9-2 18M12 3c3 4 4 9 2 18"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Priya Shrestha" required/>
+                <span class="field-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required/>
+                <span class="field-error" id="emailError"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Project Type</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a service...</option>
+                <option value="graphic">Graphic Design</option>
+                <option value="video">Video Editing</option>
+                <option value="web">Web Design</option>
+                <option value="code">Front-End Development</option>
+                <option value="other">Something Else</option>
+              </select>
+              <span class="field-error" id="subjectError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Tell Me About Your Project</label>
+              <textarea id="message" name="message" rows="5" placeholder="What are you looking to create? Share as much detail as you'd like..." required></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-sending" style="display:none;">Sending...</span>
+            </button>
+
+            <!-- Success / Error feedback -->
+            <div class="form-feedback success" id="formSuccess" style="display:none;">
+              <span>✓</span> Thank you! I'll get back to you within 24 hours.
+            </div>
+            <div class="form-feedback error" id="formError" style="display:none;">
+              <span>✗</span> Oops! Please check the form and try again.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  
+  <!-- Project Details Popup -->
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal-backdrop" id="projectModalBackdrop"></div>
+
+    <div class="project-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
+      <button class="project-modal-close" id="projectModalClose" aria-label="Close project details">×</button>
+
+      <span class="modal-project-type" id="modalProjectType">Project Type</span>
+      <h3 id="modalProjectTitle">Project Title</h3>
+
+      <div class="modal-detail-grid">
+        <div class="modal-detail-item">
+          <span>Tools / Focus</span>
+          <p id="modalProjectTools">Tools used</p>
+        </div>
+
+        <div class="modal-detail-item">
+          <span>Project Goal</span>
+          <p id="modalProjectGoal">Project goal</p>
+        </div>
+
+        <div class="modal-detail-item modal-detail-wide">
+          <span>Final Result</span>
+          <p id="modalProjectResult">Final result</p>
+        </div>
+      </div>
+
+      <a href="#contact" class="btn btn-primary modal-contact-btn" id="modalContactBtn">Start Similar Project</a>
+    </div>
+  </div>
+
+
+<footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-initials">CL</span>
+        <span>Charchita Luitel</span>
+      </div>
+      <p class="footer-tagline">Designing, Editing & Building with Intention.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="footerYear"></span> Charchita Luitel. Crafted with ♡ in Kathmandu.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
