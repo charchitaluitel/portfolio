@@ -323,7 +323,7 @@
   });
 
   // Submit handler
-  form.addEventListener('submit', function(e) {
+  form.addEventListener('submit', async function(e) {
     e.preventDefault();
 
     // Hide previous feedback
@@ -342,31 +342,36 @@
       return;
     }
 
-    // Simulate submission (replace with actual fetch() call)
     submitBtn.disabled = true;
     btnText.style.display = 'none';
     btnSending.style.display = 'inline';
 
-    setTimeout(() => {
-      // Reset loading state
-      submitBtn.disabled = false;
-      btnText.style.display = 'inline';
-      btnSending.style.display = 'none';
+    try {
+      const response = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
 
-      // Show success message
+      if (!response.ok) {
+        throw new Error(`Netlify form submission failed with status ${response.status}`);
+      }
+
       successMsg.style.display = 'flex';
-
-      // Reset form
       form.reset();
-
-      // Scroll success message into view
       successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 
-      // Auto-hide after 6 seconds
       setTimeout(() => {
         successMsg.style.display = 'none';
       }, 6000);
-    }, 1600); // Simulate network delay
+    } catch (error) {
+      console.error('Contact form submission failed:', error);
+      errorMsg.style.display = 'flex';
+    } finally {
+      submitBtn.disabled = false;
+      btnText.style.display = 'inline';
+      btnSending.style.display = 'none';
+    }
   });
 })();
 
